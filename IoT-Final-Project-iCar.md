@@ -73,6 +73,7 @@ https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0888.JPG)
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0889.JPG)
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0890.JPG)
+![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/Screenshot_20190502-225953.jpg)
  
 ### Conclusion and Future Work
 The conclusion for our final project iCar – we were able to make the vehicle to drive by itself without any user assistance. We also create a remote controller using our mobile phone to control the car. We were able to control it to move forward, backward, turn left, turn right, and set auto pilot as well. With this project we created we lay the foundation for future work on vehicle being operated and self-driven without a driver. Some future work include detecting human, animal, and any objects that may cause damage to the vehicle, so the car can avoid them, mounting a camera and motion detector on the vehicle – this allow drivers to view and be notify when someone approach their car, install a GPS system which shows the car’s location – an example: your car drive you to work and auto pilot back home and you want to be notify if your car made and how long it took. There are more future components that can be added in the car to provide greater user friend experience for all ages.
