@@ -71,6 +71,8 @@ As a team we review the final product of our project and we were pleased with th
 www.youtube.com/watch?v=zg8SglUInyY&feature=youtu.be
 ### Sources Code Sang Ly (5):
 https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code
+Sang Ly (5) -- Wiki
+https://github.com/Sang-Ly/IoT-Final-Project/wiki/IoT-Final-Project-iCar
 
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0887.JPG)
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0888.JPG)
