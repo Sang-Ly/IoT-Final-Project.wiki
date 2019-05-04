@@ -50,11 +50,12 @@ As a team, our background study mainly came from our IoT class, however, we also
 The method our team took to complete this final project were to start from the bottom and build our way up. First, we tested if our motor were working properly, then we started to assemble the components together. We started with the wheels and motors – attaching them to a cardboard which layout our foundation for other components to be put on top. We then move on to attaching the Arduino mega and motor shield in the center of the cardboard – which will be used to control our motors and sensors. Afterward, we attached all other components – Servo, Sonar Sensor, Bluetooth, and battery – on the cardboard. Once we managed to stabilize our components, we begin coding in Arduino. We setup a set of codes that will allow our car to auto pilot itself without any user interfering. Next, we used MIT App Inventor to create our mobile application – which is used to control our car. Lastly, we program our Arduino to interact with our mobile application and act upon when buttons are pressed on the mobile application.
  
 ### Circuit Diagram
- 
+ ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/Circuit%20Diagram.jpg)
 This circuit diagram shows how we connect our motors, Sonar Sensors, Servo and battery to our motor driver shield. 
- 
+ ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/HC05_bb-1024x474.jpg)
 This circuit diagram shows how we connect our Bluetooth Sensor to our Arduino mega.
-  
+ ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/image%20(1).png)
+![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/image%20(2).png)
 This is our MIT App Inventor for our remote control.
  
 ### Results and Evaluation
