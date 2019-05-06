@@ -7,6 +7,8 @@ https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code
 ### Sang Ly (5) -- Wiki
 https://github.com/Sang-Ly/IoT-Final-Project/wiki/IoT-Final-Project-iCar
 
+### GULNOZA KHAKIMOVA (3) Wiki
+https://github.com/Gnkhakimova/CS5590-IoT/wiki/Final-Project
 
 University of Missouri – Kansas City
 SEE 5590/490
