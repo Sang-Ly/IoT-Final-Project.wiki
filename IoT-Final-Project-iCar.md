@@ -7,8 +7,10 @@ https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code
 ### Sang Ly (5) -- Wiki
 https://github.com/Sang-Ly/IoT-Final-Project/wiki/IoT-Final-Project-iCar
 
-### GULNOZA KHAKIMOVA (3) Wiki
+### Gulnoza Khakimova (3) Wiki
 https://github.com/Gnkhakimova/CS5590-IoT/wiki/Final-Project
+
+### Murali Krishna Sai Chukka (2) Wiki
 
 University of Missouri – Kansas City
 SEE 5590/490
@@ -75,6 +77,9 @@ www.youtube.com/watch?v=zg8SglUInyY&feature=youtu.be
 https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code
 Sang Ly (5) -- Wiki
 https://github.com/Sang-Ly/IoT-Final-Project/wiki/IoT-Final-Project-iCar
+Gulnoza Khakimova (3) Wiki
+https://github.com/Gnkhakimova/CS5590-IoT/wiki/Final-Project
+Murali Krishna Sai Chukka (2) Wiki
 
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0887.JPG)
 ![](https://github.com/Sang-Ly/IoT-Final-Project/blob/master/Final%20Project/IMG_0888.JPG)
