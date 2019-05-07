@@ -11,6 +11,7 @@ https://github.com/Sang-Ly/IoT-Final-Project/wiki/IoT-Final-Project-iCar
 https://github.com/Gnkhakimova/CS5590-IoT/wiki/Final-Project
 
 ### Murali Krishna Sai Chukka (2) Wiki
+https://github.com/chkrish9/CS5590-IoT-Project/wiki/Project
 
 University of Missouri – Kansas City
 SEE 5590/490
